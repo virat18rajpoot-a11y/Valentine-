@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sachin ❤️ Kunnu</title>
+<style>
+body{
+  background: linear-gradient(135deg,#ff758c,#ff7eb3);
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family:cursive;
+}
+.card{
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 20px 40px rgba(0,0,0,.3);
+}
+button{
+  padding:15px 30px;
+  font-size:18px;
+  border:none;
+  border-radius:30px;
+  cursor:pointer;
+}
+#yes{background:#ff4d6d;color:white;}
+#no{position:absolute;background:#999;color:white;}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h1>Sachin ❤️ Kunnu</h1>
+  <h2>Will you be my Valentine?</h2><br>
+  <button id="yes" onclick="love()">YES 💖</button>
+  <button id="no" onmouseover="move()">NO 😜</button>
+</div>
+
+<audio autoplay loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">
+</audio>
+
+<script>
+function love(){
+  alert("I love you Kunnu ❤️ You're mine forever 😘");
+}
+function move(){
+  let x=Math.random()*300;
+  let y=Math.random()*300;
+  no.style.left=x+"px";
+  no.style.top=y+"px";
+}
+</script>
+
+</body>
+</html>
